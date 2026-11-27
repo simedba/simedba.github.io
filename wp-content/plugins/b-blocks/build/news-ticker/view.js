@@ -1,0 +1,1 @@
+(()=>{"use strict";document.addEventListener("DOMContentLoaded",(function(){document.querySelectorAll(".wp-block-b-blocks-news-ticker").forEach((function(e){const t=e.dataset.speed||50,n=e.querySelector(".news-ticker-items");if(n){n.style.setProperty("--ticker-speed",t+"s");const e=n.cloneNode(!0);n.parentNode.appendChild(e)}}))}))})();
