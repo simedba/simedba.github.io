@@ -631,7 +631,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Fetch the 153 articles index into memory on first focus
     input.addEventListener("focus", function () {
       if (!searchIndex) {
-        fetch("/search.json")
+        fetch("/search.json?v=" + Date.now(), { cache: "no-store" })
           .then(res => res.json())
           .then(data => { searchIndex = data; })
           .catch(err => console.error("Could not load search index:", err));
